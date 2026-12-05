@@ -1223,7 +1223,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/array/",\
         "packageDependencies": [\
           ["@johngw/array", "workspace:packages/array"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1238,7 +1238,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@johngw/async", "workspace:packages/async"],\
           ["@johngw/object", "workspace:packages/object"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1254,7 +1254,7 @@ const RAW_RUNTIME_STATE =
           ["@johngw/async", "workspace:packages/async"],\
           ["@johngw/async-iterator", "workspace:packages/async-iterator"],\
           ["@johngw/object", "workspace:packages/object"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1268,7 +1268,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/error/",\
         "packageDependencies": [\
           ["@johngw/error", "workspace:packages/error"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1283,7 +1283,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@johngw/async-iterator", "workspace:packages/async-iterator"],\
           ["@johngw/fs", "workspace:packages/fs"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1297,7 +1297,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/function/",\
         "packageDependencies": [\
           ["@johngw/function", "workspace:packages/function"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1331,7 +1331,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/iterator/",\
         "packageDependencies": [\
           ["@johngw/iterator", "workspace:packages/iterator"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["ts-toolbelt", "npm:9.6.0"],\
           ["tslib", "npm:2.8.1"],\
@@ -1368,7 +1368,7 @@ const RAW_RUNTIME_STATE =
           ["@johngw/array", "workspace:packages/array"],\
           ["@johngw/js-util-perf", "workspace:packages/perf"],\
           ["@types/cli-table", "npm:0.3.4"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["cli-table", "npm:0.3.11"],\
           ["colors", "npm:1.4.0"],\
           ["ts-node", "virtual:3945bc26f90f6f09b84b924aa60e60e3cda1452bdb4285bb88f79098b0ac0ed1bbaf6c5c6af4cada6065d98304abc7d835de08d56b7af66a9513ecc2955e98a2#npm:10.9.2"],\
@@ -1383,7 +1383,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/map/",\
         "packageDependencies": [\
           ["@johngw/map", "workspace:packages/map"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -1397,7 +1397,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/object/",\
         "packageDependencies": [\
           ["@johngw/object", "workspace:packages/object"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
@@ -3107,6 +3107,14 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/@types-node-npm-24.19.2-57343a6385-5bc31df093.zip/node_modules/@types/node/",\
         "packageDependencies": [\
           ["@types/node", "npm:24.19.2"],\
+          ["undici-types", "npm:7.24.6"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:24.19.4", {\
+        "packageLocation": "./.yarn/cache/@types-node-npm-24.19.4-812026abd7-90981db59d.zip/node_modules/@types/node/",\
+        "packageDependencies": [\
+          ["@types/node", "npm:24.19.4"],\
           ["undici-types", "npm:7.24.6"]\
         ],\
         "linkType": "HARD"\
@@ -13606,7 +13614,7 @@ const RAW_RUNTIME_STATE =
           ["@tsconfig/node12", "npm:1.0.9"],\
           ["@tsconfig/node14", "npm:1.0.1"],\
           ["@tsconfig/node16", "npm:1.0.2"],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["@types/swc__core", null],\
           ["@types/swc__wasm", null],\
           ["@types/typescript", null],\
@@ -14158,7 +14166,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jiti", null],\
           ["@types/less", null],\
           ["@types/lightningcss", null],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["@types/sass", null],\
           ["@types/sass-embedded", null],\
           ["@types/stylus", null],\
@@ -14300,7 +14308,7 @@ const RAW_RUNTIME_STATE =
           ["@types/edge-runtime__vm", null],\
           ["@types/happy-dom", null],\
           ["@types/jsdom", null],\
-          ["@types/node", "npm:24.19.2"],\
+          ["@types/node", "npm:24.19.4"],\
           ["@types/vitest__browser", null],\
           ["@types/vitest__ui", null],\
           ["@vitest/browser", null],\
