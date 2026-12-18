@@ -1316,7 +1316,7 @@ const RAW_RUNTIME_STATE =
           ["@types/rimraf", "npm:4.0.5"],\
           ["@types/yeoman-generator", "npm:6.0.0"],\
           ["change-case", "npm:5.4.4"],\
-          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:4.1.5"],\
+          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:6.1.1"],\
           ["prettier", "npm:3.9.10"],\
           ["rimraf", "npm:6.1.3"],\
           ["tslib", "npm:2.8.1"],\
@@ -9325,21 +9325,21 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:4.1.5", {\
-        "packageLocation": "./.yarn/cache/mem-fs-npm-4.1.5-693d58761c-7d5c41e2be.zip/node_modules/mem-fs/",\
+      ["npm:6.1.1", {\
+        "packageLocation": "./.yarn/cache/mem-fs-npm-6.1.1-94c394f14b-fc7cc8b3ca.zip/node_modules/mem-fs/",\
         "packageDependencies": [\
-          ["mem-fs", "npm:4.1.5"]\
+          ["mem-fs", "npm:6.1.1"]\
         ],\
         "linkType": "SOFT"\
       }],\
-      ["virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:4.1.5", {\
-        "packageLocation": "./.yarn/__virtual__/mem-fs-virtual-b7fa01b2be/0/cache/mem-fs-npm-4.1.5-693d58761c-7d5c41e2be.zip/node_modules/mem-fs/",\
+      ["virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:6.1.1", {\
+        "packageLocation": "./.yarn/__virtual__/mem-fs-virtual-1e61744085/0/cache/mem-fs-npm-6.1.1-94c394f14b-fc7cc8b3ca.zip/node_modules/mem-fs/",\
         "packageDependencies": [\
           ["@types/node", "npm:24.19.2"],\
           ["@types/vinyl", null],\
-          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:4.1.5"],\
-          ["vinyl", "npm:3.0.1"],\
-          ["vinyl-file", "npm:5.0.0"]\
+          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:6.1.1"],\
+          ["strip-bom-buf", "npm:3.0.1"],\
+          ["vinyl", "npm:3.0.1"]\
         ],\
         "packagePeers": [\
           "@types/node",\
@@ -9368,7 +9368,7 @@ const RAW_RUNTIME_STATE =
           ["ejs", "npm:3.1.10"],\
           ["globby", "npm:14.1.0"],\
           ["isbinaryfile", "npm:5.0.3"],\
-          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:4.1.5"],\
+          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:6.1.1"],\
           ["mem-fs-editor", "virtual:09f8cf214e9b619d65ece81d3e21bf2bc388b0988fca93ffe82169c5d758ad64f594b969145e83bd0f6b489cbe1cf677e564f53dc24161871721b076378af0c3#npm:11.1.4"],\
           ["minimatch", "npm:9.0.5"],\
           ["multimatch", "npm:7.0.0"],\
@@ -14816,7 +14816,7 @@ const RAW_RUNTIME_STATE =
           ["json-schema", "npm:0.4.0"],\
           ["latest-version", "npm:9.0.0"],\
           ["lodash-es", "npm:4.17.21"],\
-          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:4.1.5"],\
+          ["mem-fs", "virtual:4837ceb6fbcfc2176a98b4a6e05c0c6673ba5d0dacf2e1bd402500982382c7fc3224e31c3eec2681f6f6055b55ab78cc55cb37389b9700d72b17929521abd652#npm:6.1.1"],\
           ["mem-fs-editor", "virtual:09f8cf214e9b619d65ece81d3e21bf2bc388b0988fca93ffe82169c5d758ad64f594b969145e83bd0f6b489cbe1cf677e564f53dc24161871721b076378af0c3#npm:11.1.4"],\
           ["minimist", "npm:1.2.8"],\
           ["read-package-up", "npm:11.0.0"],\
