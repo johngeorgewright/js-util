@@ -979,7 +979,7 @@ __metadata:
     "@types/rimraf": "npm:4.0.5"
     "@types/yeoman-generator": "npm:6.0.0"
     change-case: "npm:5.4.4"
-    mem-fs: "npm:4.1.5"
+    mem-fs: "npm:6.1.1"
     prettier: "npm:3.9.10"
     rimraf: "npm:6.1.3"
     tslib: "npm:2.8.1"
@@ -8287,12 +8287,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mem-fs@npm:4.1.5":
-  version: 4.1.5
-  resolution: "mem-fs@npm:4.1.5"
+"mem-fs@npm:6.1.1":
+  version: 6.1.1
+  resolution: "mem-fs@npm:6.1.1"
   dependencies:
+    strip-bom-buf: "npm:^3.0.1"
     vinyl: "npm:^3.0.1"
-    vinyl-file: "npm:^5.0.0"
   peerDependencies:
     "@types/node": ">=18"
     "@types/vinyl": ^2.0.12
@@ -8301,7 +8301,7 @@ __metadata:
       optional: true
     "@types/vinyl":
       optional: true
-  checksum: 10/7d5c41e2be46e5a53903e3f13226f2cc66489e05e4e9b40bdc9becde58a90e89636c26da0fd668b41b2c062b58d94ef95977453553b33f50f85e2a0ac1538c4d
+  checksum: 10/fc7cc8b3ca83f7c31719d47ccfb646a3726a5ec6a0ce721d764a80b2c6c73f9db4fe4d9fd312556b2901ae468ec2dd0634757d599aa5972b5f415e50b9065718
   languageName: node
   linkType: hard
 
